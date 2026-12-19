@@ -7,9 +7,9 @@ https://bb.ccc158.ggff.net (Cloudflare Worker `vlt-6nf7y1ix3c`).
 - Fork created: 2026-12-19 (repository name carries the date suffix
   per the owner's fork-naming rule)
 - Currently deployed build: upstream commit
-  `954bd05c10535e5828e43103caa821514c333f7c` (2026-11-21),
-  package version 1.8.2. The fork's `main` may be newer than the
-  deployed build; test before redeploying from `main`.
+  `b5931f9c61889127d3e0e24bcf9f1727500688db` (2026-12-10),
+  package version 1.8.2; upgraded 2026-12-19 from `954bd05`
+  (2026-11-21) after local tests passed, production routes verified.
 - Local change vs upstream: `wrangler.kv.toml` carries the deployment
   configuration (random Worker name `vlt-6nf7y1ix3c`, D1 database
   `vlt-6nf7y1ix3c-db`, KV namespace `vlt-6nf7y1ix3c-attachments-kv`).
